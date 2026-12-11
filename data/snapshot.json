@@ -1,0 +1,605 @@
+{
+  "nodes": [
+    {
+      "id": 60,
+      "title": "06.1 - Build the shared visual design and mock frontend preview",
+      "state": "CLOSED",
+      "owners": [
+        "Aledinn"
+      ],
+      "deps": [
+        11
+      ]
+    },
+    {
+      "id": 54,
+      "title": "32 - Improve overall documentation",
+      "state": "OPEN",
+      "owners": [
+        "Smithiboss"
+      ],
+      "deps": []
+    },
+    {
+      "id": 52,
+      "title": "07.2 - [FRONTEND] Test the first order-to-display slice in CI",
+      "state": "OPEN",
+      "owners": [
+        "peisha2"
+      ],
+      "deps": []
+    },
+    {
+      "id": 51,
+      "title": "07.1 - [BACKEND] Test the first order-to-display slice in CI",
+      "state": "CLOSED",
+      "owners": [
+        "peisha2"
+      ],
+      "deps": []
+    },
+    {
+      "id": 42,
+      "title": "05.1 - Component tests check the displayed values and states. Test inputs stay in tests; normal startup has no bundled order.",
+      "state": "CLOSED",
+      "owners": [
+        "Piccocelli123"
+      ],
+      "deps": []
+    },
+    {
+      "id": 37,
+      "title": "08 - Propose and agree the storage architecture",
+      "state": "CLOSED",
+      "owners": [
+        "Aledinn"
+      ],
+      "deps": [
+        7
+      ]
+    },
+    {
+      "id": 36,
+      "title": "31 - Prepare the MVP release and handover",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        35
+      ]
+    },
+    {
+      "id": 35,
+      "title": "30 - Demonstrate acceptance on at least three machines",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        34
+      ]
+    },
+    {
+      "id": 34,
+      "title": "29 - Write and try the user and deployment guides",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        33
+      ]
+    },
+    {
+      "id": 33,
+      "title": "28 - Run MVP regression and recovery tests",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        23,
+        25,
+        29,
+        32
+      ]
+    },
+    {
+      "id": 32,
+      "title": "27 - Configure and verify all seven workstations",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        21,
+        27,
+        31
+      ]
+    },
+    {
+      "id": 31,
+      "title": "26 - Test the UI on the first physical workstation",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        30
+      ]
+    },
+    {
+      "id": 30,
+      "title": "25 - Package and deploy the app with Docker",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        20
+      ]
+    },
+    {
+      "id": 29,
+      "title": "24 - Export stored records and verify consistency",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        15,
+        28
+      ]
+    },
+    {
+      "id": 28,
+      "title": "23 - Show recorded execution history",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": 27,
+      "title": "22 - Calculate delays and display configured indicators",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        18,
+        20,
+        26
+      ]
+    },
+    {
+      "id": 26,
+      "title": "21 - Define per-machine yellow and red indicator rules",
+      "state": "OPEN",
+      "owners": [
+        "Aledinn"
+      ],
+      "deps": []
+    },
+    {
+      "id": 25,
+      "title": "20 - Show selected machine values in the station view",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        24
+      ]
+    },
+    {
+      "id": 24,
+      "title": "19 - Refresh station data from application and PREKIT updates",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        20
+      ]
+    },
+    {
+      "id": 23,
+      "title": "18 - Import and update daily orders through the agreed store",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        16,
+        22
+      ]
+    },
+    {
+      "id": 22,
+      "title": "17 - Support daily orders in JSON, YAML, TOML and CSV",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        8,
+        15
+      ]
+    },
+    {
+      "id": 21,
+      "title": "16 - Connect the operator controls to backend actions",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": 20,
+      "title": "15 - Connect the workstation page to the real order API",
+      "state": "OPEN",
+      "owners": [
+        "Aledinn"
+      ],
+      "deps": [
+        11,
+        16
+      ]
+    },
+    {
+      "id": 19,
+      "title": "14 - Expose permission-checked operator action endpoints",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        18
+      ]
+    },
+    {
+      "id": 18,
+      "title": "13 - Implement workflow logic and atomic conflict checks",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        16,
+        17
+      ]
+    },
+    {
+      "id": 17,
+      "title": "12 - Store and retrieve execution records through the agreed adapter",
+      "state": "OPEN",
+      "owners": [],
+      "deps": [
+        13,
+        14,
+        37
+      ]
+    },
+    {
+      "id": 16,
+      "title": "11 - Implement the agreed order storage and query API",
+      "state": "OPEN",
+      "owners": [
+        "amin3007"
+      ],
+      "deps": [
+        9,
+        13,
+        37
+      ]
+    },
+    {
+      "id": 15,
+      "title": "10 - Agree the daily-file and export contracts",
+      "state": "OPEN",
+      "owners": [
+        "peisha2"
+      ],
+      "deps": [
+        7
+      ]
+    },
+    {
+      "id": 14,
+      "title": "09 - Agree the operator workflow and clock rules",
+      "state": "OPEN",
+      "owners": [
+        "Smithiboss"
+      ],
+      "deps": []
+    },
+    {
+      "id": 13,
+      "title": "02 - Connect FastAPI to PREKIT and read one Signal",
+      "state": "CLOSED",
+      "owners": [
+        "Aledinn"
+      ],
+      "deps": []
+    },
+    {
+      "id": 12,
+      "title": "07 - Test the first order-to-display slice in CI",
+      "state": "OPEN",
+      "owners": [
+        "peisha2"
+      ],
+      "deps": [
+        8,
+        11
+      ]
+    },
+    {
+      "id": 11,
+      "title": "06 - Build workstation selection and the operations page",
+      "state": "OPEN",
+      "owners": [
+        "Aledinn"
+      ],
+      "deps": [
+        10
+      ]
+    },
+    {
+      "id": 10,
+      "title": "05 - Build the operation information component",
+      "state": "CLOSED",
+      "owners": [
+        "Piccocelli123"
+      ],
+      "deps": [
+        9
+      ]
+    },
+    {
+      "id": 9,
+      "title": "04 - Filter orders into workstation operation rows",
+      "state": "CLOSED",
+      "owners": [
+        "peisha2"
+      ],
+      "deps": [
+        7
+      ]
+    },
+    {
+      "id": 8,
+      "title": "03 - Parse and validate one JSON order",
+      "state": "CLOSED",
+      "owners": [
+        "amin3007"
+      ],
+      "deps": [
+        7
+      ]
+    },
+    {
+      "id": 7,
+      "title": "01 - Define the shared order and operation models",
+      "state": "CLOSED",
+      "owners": [
+        "Aledinn"
+      ],
+      "deps": []
+    }
+  ],
+  "edges": [
+    {
+      "from": 11,
+      "to": 60,
+      "source": "Issue description"
+    },
+    {
+      "from": 7,
+      "to": 37,
+      "source": "GitHub"
+    },
+    {
+      "from": 35,
+      "to": 36,
+      "source": "GitHub"
+    },
+    {
+      "from": 34,
+      "to": 35,
+      "source": "GitHub"
+    },
+    {
+      "from": 33,
+      "to": 34,
+      "source": "GitHub"
+    },
+    {
+      "from": 23,
+      "to": 33,
+      "source": "GitHub"
+    },
+    {
+      "from": 25,
+      "to": 33,
+      "source": "GitHub"
+    },
+    {
+      "from": 29,
+      "to": 33,
+      "source": "GitHub"
+    },
+    {
+      "from": 32,
+      "to": 33,
+      "source": "GitHub"
+    },
+    {
+      "from": 21,
+      "to": 32,
+      "source": "GitHub"
+    },
+    {
+      "from": 27,
+      "to": 32,
+      "source": "GitHub"
+    },
+    {
+      "from": 31,
+      "to": 32,
+      "source": "GitHub"
+    },
+    {
+      "from": 30,
+      "to": 31,
+      "source": "GitHub"
+    },
+    {
+      "from": 20,
+      "to": 30,
+      "source": "GitHub"
+    },
+    {
+      "from": 15,
+      "to": 29,
+      "source": "GitHub"
+    },
+    {
+      "from": 28,
+      "to": 29,
+      "source": "GitHub"
+    },
+    {
+      "from": 19,
+      "to": 28,
+      "source": "GitHub"
+    },
+    {
+      "from": 20,
+      "to": 28,
+      "source": "GitHub"
+    },
+    {
+      "from": 18,
+      "to": 27,
+      "source": "GitHub"
+    },
+    {
+      "from": 20,
+      "to": 27,
+      "source": "GitHub"
+    },
+    {
+      "from": 26,
+      "to": 27,
+      "source": "GitHub"
+    },
+    {
+      "from": 24,
+      "to": 25,
+      "source": "GitHub"
+    },
+    {
+      "from": 20,
+      "to": 24,
+      "source": "GitHub"
+    },
+    {
+      "from": 16,
+      "to": 23,
+      "source": "GitHub"
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "source": "GitHub"
+    },
+    {
+      "from": 8,
+      "to": 22,
+      "source": "GitHub"
+    },
+    {
+      "from": 15,
+      "to": 22,
+      "source": "GitHub"
+    },
+    {
+      "from": 19,
+      "to": 21,
+      "source": "GitHub"
+    },
+    {
+      "from": 20,
+      "to": 21,
+      "source": "GitHub"
+    },
+    {
+      "from": 11,
+      "to": 20,
+      "source": "GitHub"
+    },
+    {
+      "from": 16,
+      "to": 20,
+      "source": "GitHub"
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "source": "GitHub"
+    },
+    {
+      "from": 16,
+      "to": 18,
+      "source": "GitHub"
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "source": "GitHub"
+    },
+    {
+      "from": 13,
+      "to": 17,
+      "source": "GitHub"
+    },
+    {
+      "from": 14,
+      "to": 17,
+      "source": "GitHub"
+    },
+    {
+      "from": 37,
+      "to": 17,
+      "source": "GitHub"
+    },
+    {
+      "from": 9,
+      "to": 16,
+      "source": "GitHub"
+    },
+    {
+      "from": 13,
+      "to": 16,
+      "source": "GitHub"
+    },
+    {
+      "from": 37,
+      "to": 16,
+      "source": "GitHub"
+    },
+    {
+      "from": 7,
+      "to": 15,
+      "source": "GitHub"
+    },
+    {
+      "from": 8,
+      "to": 12,
+      "source": "GitHub"
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "source": "GitHub"
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "source": "GitHub"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "source": "GitHub"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "source": "GitHub"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "source": "GitHub"
+    }
+  ],
+  "updated": "2026-12-11T22:02:21+01:00"
+}

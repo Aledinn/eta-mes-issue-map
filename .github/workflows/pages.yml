@@ -1,0 +1,49 @@
+name: Refresh and publish issue map
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: issue-map-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Test generator
+        run: python -m unittest discover -s tests
+      - name: Refresh issue metadata
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_ISSUES_TOKEN }}
+        shell: bash
+        run: |
+          if [ -n "$GH_TOKEN" ]; then
+            gh issue list --repo Aledinn/eta-mes --state all --limit 1000 \
+              --json number,title,state,assignees,blockedBy,body > "$RUNNER_TEMP/issues.json"
+            python scripts/build.py --input "$RUNNER_TEMP/issues.json"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            echo "::warning::SOURCE_ISSUES_TOKEN is missing. Publishing the dated initial snapshot."
+            python scripts/build.py
+          else
+            echo "::error::Set SOURCE_ISSUES_TOKEN to enable private issue refresh."
+            exit 1
+          fi
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: public
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
