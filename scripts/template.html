@@ -58,6 +58,9 @@ viewport.addEventListener('lostpointercapture',event=>{if(pan&&event.pointerId==
 viewport.addEventListener('click',event=>{
   if(suppressPanClick&&event.detail>0){event.preventDefault();event.stopPropagation();suppressPanClick=false}
 },true);
+viewport.addEventListener('click',event=>{
+  if(!event.target.closest('.node')){selected=null;draw()}
+});
 viewport.addEventListener('dragstart',event=>event.preventDefault());
 
 </script></body></html>
