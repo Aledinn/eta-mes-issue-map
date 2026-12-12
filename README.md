@@ -2,7 +2,7 @@
 
 Public dependency map: https://aledinn.github.io/eta-mes-issue-map/
 
-Green = closed. Yellow = assigned and open. Orange = unassigned and open with no open recorded prerequisites. Red = unassigned and blocked. External approvals/access can still block an orange issue. Arrows run from prerequisite to dependent. Filter by assignee or status; click a card to highlight its chain, or its underlined heading to open the issue.
+Green = closed. Yellow = assigned and open. Orange = unassigned and open with no open recorded prerequisites. Red = unassigned and blocked. External approvals/access can still block an orange issue. Arrows run from prerequisite to dependent. Drag the graph with the mouse to pan; native scrolling, touch scrolling and keyboard navigation remain available. Filter by assignee or status; click a card to highlight its chain, or its underlined heading to open the issue.
 
 This website intentionally publishes issue titles, states, assignee usernames and dependency links from `Aledinn/eta-mes`. The source repository remains private. Issue links still require source-repository access. Issue bodies are processed temporarily only to extract explicit Depends on links; bodies, comments, credentials and project documents are not published.
 
